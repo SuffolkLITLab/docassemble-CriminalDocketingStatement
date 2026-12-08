@@ -613,7 +613,7 @@ fields:
       - Search Warrant, application, or affidavit, before return. G. L. c. 276, § 2B. 
       - Social Worker records. G. L. c. 112, § 135A.
       - Trade secrets and other confidential matters in connection with discovery. Mass. R. Civ. P. 26(c)(7).
-      - Victim's name in Sexual Assault Record. G. L c. 265, § 24C; G. L. c. 264, §§ 13B, 13B ½, 13B ¾; G. L. c. 265, §§ 22, 23, 23A, 23B; G. L. c. 265, §§ 22A, 22B, 22C; G. L. c. 265, § 24; G. L. c. 265, § 24B.
+      - Victim's name in Sexual Assault Record. G. L. c. 265, § 24C; G. L. c. 264, §§ 13B, 13B ½, 13B ¾; G. L. c. 265, §§ 22, 23, 23A, 23B; G. L. c. 265, §§ 22A, 22B, 22C; G. L. c. 265, § 24; G. L. c. 265, § 24B.
       - Victim program locations. G. L. c. 233, §§ 20J and 20K. 
     none of the above: False
 ---
@@ -922,8 +922,7 @@ id: signature fields
 question: |
   Sign your name
 subquestion: |
-  By signing your name, you agree to
-  our terms and conditions.
+  By drawing your signature below, you are signing this Criminal Docketing Statement as the person filing it with the Appeals Court.
 signature: users[0].signature
 
 ---
